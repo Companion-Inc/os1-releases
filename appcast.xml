@@ -6,12 +6,12 @@
     <description>Signed automatic updates for OS1.</description>
     <language>en</language>
     <item>
-      <title>OS1 0.1.202612250432</title>
-      <pubDate>Fri, 25 Dec 2026 04:35:05 +0000</pubDate>
-      <sparkle:version>202612250432</sparkle:version>
-      <sparkle:shortVersionString>0.1.202612250432</sparkle:shortVersionString>
+      <title>OS1 0.1.202612250457</title>
+      <pubDate>Fri, 25 Dec 2026 05:00:51 +0000</pubDate>
+      <sparkle:version>202612250457</sparkle:version>
+      <sparkle:shortVersionString>0.1.202612250457</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/Companion-Inc/os1-releases/releases/download/v0.1.202612250432-a903ae0/OS1-v0.1.202612250432-a903ae0.zip" length="44510569" type="application/octet-stream" sparkle:edSignature="/VGuZozYBdN+PusCW/3Y/uUal4GTb61TWVDy8xpMt9Z6g5lEukrC3jx9DcOmtfwV/W/tdLeau09aU3KCm9KiBA==" />
+      <enclosure url="https://github.com/Companion-Inc/os1-releases/releases/download/v0.1.202612250457-f61bc94/OS1-v0.1.202612250457-f61bc94.zip" length="44538923" type="application/octet-stream" sparkle:edSignature="SktkjfXPTZXRVxaDdLdiDIHILENSLvcGAmebWDGF+PYN5rEfg77VpBEYqR9ZXj9WCB06lmLqHyDLs7epsdN4Ag==" />
     </item>
   </channel>
 </rss>
